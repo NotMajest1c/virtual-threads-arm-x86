@@ -1,0 +1,11 @@
+test,variant,cpuset,rep,wall_s,arch,raw
+http_split_virtual,four_cores,"0,1,2,3",3,41.3,aarch64,"RESULT,http,virtual,closed,0,200,494213,16469.0,51.344,102.574,123.682,2.99,12,529,254,1039,0,990|SPLIT,1.423,1.581"
+http_split_virtual,four_cores,"0,1,2,3",5,41.2,aarch64,"RESULT,http,virtual,closed,0,200,490389,16340.8,52.122,104.570,125.290,2.99,12,572,248,1017,0,1000|SPLIT,1.413,1.591"
+http_split_virtual,four_cores,"0,1,2,3",4,41.2,aarch64,"RESULT,http,virtual,closed,0,200,490066,16334.6,52.008,103.688,122.048,2.96,11,518,303,1003,0,993|SPLIT,1.394,1.586"
+http_split_platform,four_cores,"0,1,2,3",3,41.2,aarch64,"RESULT,http,platform,closed,0,200,455267,15175.2,64.921,73.585,100.803,2.90,9,310,335,905,0,1000|SPLIT,1.318,1.605"
+http_split_platform,four_cores,"0,1,2,3",1,41.2,aarch64,"RESULT,http,platform,closed,0,200,447243,14908.1,64.851,75.759,140.646,2.93,12,729,344,1396,0,1000|SPLIT,1.369,1.585"
+http_split_virtual,four_cores,"0,1,2,3",2,41.3,aarch64,"RESULT,http,virtual,closed,0,200,482647,16088.7,53.481,107.290,127.972,2.99,12,573,308,1370,0,996|SPLIT,1.446,1.565"
+http_split_platform,four_cores,"0,1,2,3",2,41.3,aarch64,"RESULT,http,platform,closed,0,200,446905,14898.0,64.478,82.766,143.229,2.89,11,733,366,743,0,1000|SPLIT,1.336,1.579"
+http_split_platform,four_cores,"0,1,2,3",4,41.2,aarch64,"RESULT,http,platform,closed,0,200,462382,15413.2,62.726,71.871,143.935,2.94,11,742,335,1678,0,998|SPLIT,1.353,1.608"
+http_split_virtual,four_cores,"0,1,2,3",1,41.2,aarch64,"RESULT,http,virtual,closed,0,200,499322,16646.8,50.917,101.771,123.390,2.97,11,512,276,1557,0,925|SPLIT,1.441,1.543"
+http_split_platform,four_cores,"0,1,2,3",5,41.2,aarch64,"RESULT,http,platform,closed,0,200,443106,14769.9,65.297,78.748,142.922,2.92,12,767,326,1583,0,999|SPLIT,1.344,1.596"

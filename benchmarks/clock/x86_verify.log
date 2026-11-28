@@ -1,0 +1,41 @@
+boot: 2026-11-27 18:19:15
+CPU CORE SOCKET NODE L1d:L1i:L2:L3
+  0    0      0    0 0:0:0:0
+  1    0      0    0 0:0:0:0
+  2    1      0    0 1:1:1:0
+  3    1      0    0 1:1:1:0
+  4    2      0    0 2:2:2:0
+  5    2      0    0 2:2:2:0
+  6    3      0    0 3:3:3:0
+  7    3      0    0 3:3:3:0
+io virtual 1 295299.3
+io platform 1 19370.4
+io virtual 2 308353.0
+io platform 2 19371.8
+io virtual 3 313407.0
+io platform 3 19371.9
+handoff virtual 0,1 PROBE,handoff,park,virtual,2146186,233.0
+spin 0,1 PROBE,handoff,spin,platform,12977543,38.5
+handoff virtual 0,1 PROBE,handoff,park,virtual,2147362,232.8
+spin 0,1 PROBE,handoff,spin,platform,23590549,21.2
+handoff virtual 0,1 PROBE,handoff,park,virtual,2332913,214.3
+spin 0,1 PROBE,handoff,spin,platform,15921272,31.4
+handoff virtual 0,2 PROBE,handoff,park,virtual,1500349,333.3
+spin 0,2 PROBE,handoff,spin,platform,17154997,29.1
+handoff virtual 0,2 PROBE,handoff,park,virtual,1450570,344.7
+spin 0,2 PROBE,handoff,spin,platform,17767594,28.1
+handoff virtual 0,2 PROBE,handoff,park,virtual,1391123,359.4
+spin 0,2 PROBE,handoff,spin,platform,17671505,28.3
+handoff virtual 0,4 PROBE,handoff,park,virtual,1383694,361.4
+spin 0,4 PROBE,handoff,spin,platform,17105465,29.2
+handoff virtual 0,4 PROBE,handoff,park,virtual,1456821,343.2
+spin 0,4 PROBE,handoff,spin,platform,17479315,28.6
+handoff virtual 0,4 PROBE,handoff,park,virtual,1492749,335.0
+spin 0,4 PROBE,handoff,spin,platform,17579100,28.4
+handoff virtual 0,6 PROBE,handoff,park,virtual,1356091,368.7
+spin 0,6 PROBE,handoff,spin,platform,17471313,28.6
+handoff virtual 0,6 PROBE,handoff,park,virtual,1478572,338.2
+spin 0,6 PROBE,handoff,spin,platform,17403375,28.7
+handoff virtual 0,6 PROBE,handoff,park,virtual,1363580,366.7
+spin 0,6 PROBE,handoff,spin,platform,17194470,29.1
+VERIFYDONE

@@ -1,0 +1,25 @@
+boot: 2026-11-27 18:19:14
+CPU CORE SOCKET NODE L1d:L1i:L2
+  0    0      0    0 0:0:0
+  1    1      0    0 0:0:0
+  2    2      0    0 0:0:0
+  3    3      0    0 0:0:0
+io virtual 1 200937.5
+io platform 1 19353.1
+io virtual 2 188437.7
+io platform 2 19365.2
+io virtual 3 191995.7
+io platform 3 19356.8
+handoff virtual 0,1 PROBE,handoff,park,virtual,559314,894.0
+spin 0,1 PROBE,handoff,spin,platform,3883046,128.8
+handoff virtual 0,1 PROBE,handoff,park,virtual,524008,954.2
+spin 0,1 PROBE,handoff,spin,platform,3553038,140.7
+handoff virtual 0,1 PROBE,handoff,park,virtual,600053,833.3
+spin 0,1 PROBE,handoff,spin,platform,3886283,128.7
+handoff virtual 0,3 PROBE,handoff,park,virtual,568571,879.4
+spin 0,3 PROBE,handoff,spin,platform,3647363,137.1
+handoff virtual 0,3 PROBE,handoff,park,virtual,590422,846.9
+spin 0,3 PROBE,handoff,spin,platform,4114866,121.5
+handoff virtual 0,3 PROBE,handoff,park,virtual,561860,889.9
+spin 0,3 PROBE,handoff,spin,platform,4110129,121.7
+VERIFYDONE

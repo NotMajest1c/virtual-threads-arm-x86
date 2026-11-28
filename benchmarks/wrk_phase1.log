@@ -1,0 +1,20 @@
+4 runs to do
+[1/4] x86-64 platform R=200: 200.07 req/s p50 6.12 p99 7.04 busy 0.008
+[2/4] x86-64 virtual R=200: 200.07 req/s p50 6.09 p99 6.89 busy 0.007
+[3/4] ARM64 virtual R=200: 200.07 req/s p50 6.18 p99 7.06 busy 0.01
+[4/4] ARM64 platform R=200: 200.07 req/s p50 6.3 p99 6.95 busy 0.009
+finished; failed=0
+12 runs to do
+[1/12] ARM64 virtual R=200000: 24847.86 req/s p50 9310.0 p99 15510.0 busy 0.978
+[2/12] ARM64 virtual R=200000: 23987.08 req/s p50 9720.0 p99 17100.0 busy 0.984
+[3/12] x86-64 virtual R=200000: 29138.77 req/s p50 7520.0 p99 16920.0 busy 0.98
+[4/12] x86-64 platform R=200000: 35094.06 req/s p50 14720.0 p99 20510.0 busy 0.869
+[5/12] x86-64 virtual R=200000: 36303.82 req/s p50 7410.0 p99 16810.0 busy 0.98
+[6/12] x86-64 virtual R=200000: 28767.71 req/s p50 8920.0 p99 15050.0 busy 0.98
+[7/12] ARM64 virtual R=200000: 24323.17 req/s p50 9400.0 p99 16340.0 busy 0.978
+[8/12] ARM64 platform R=200000: 21846.16 req/s p50 11380.0 p99 18070.0 busy 0.979
+[9/12] x86-64 platform R=200000: 25904.75 req/s p50 7580.0 p99 18810.0 busy 0.972
+[10/12] ARM64 platform R=200000: 21832.64 req/s p50 10850.0 p99 18460.0 busy 0.979
+[11/12] x86-64 platform R=200000: 33547.42 req/s p50 16290.0 p99 22740.0 busy 0.98
+[12/12] ARM64 platform R=200000: 22698.13 req/s p50 10670.0 p99 17150.0 busy 0.979
+finished; failed=0

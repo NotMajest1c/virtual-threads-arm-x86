@@ -1,0 +1,65 @@
+50 planned, 0 already done, 50 to run
+[1/50] http_open http/virtual/G1/open@3500: 3500.0 ops/s p99 25.889 ms err 0
+[2/50] http_open http/platform/G1/open@2000: 2000.0 ops/s p99 5.355 ms err 0
+[3/50] http_open http/virtual/G1/open@2000: 2000.0 ops/s p99 5.465 ms err 0
+[4/50] http_open http/platform/G1/open@2000: 2000.0 ops/s p99 5.486 ms err 0
+[5/50] http_open http/platform/G1/open@2000: 2000.0 ops/s p99 5.315 ms err 0
+[6/50] http_closed http/platform/ZGC/closed: 27106.7 ops/s p99 47.813 ms err 0
+[7/50] http_closed http/virtual/ZGC/closed: 30793.7 ops/s p99 58.518 ms err 0
+[8/50] http_open http/platform/G1/open@6000: 6000.0 ops/s p99 5.326 ms err 0
+[9/50] http_open http/platform/G1/open@3500: 3500.0 ops/s p99 26.419 ms err 0
+[10/50] http_closed http/platform/G1/closed: 27002.3 ops/s p99 73.164 ms err 0
+[11/50] http_open http/virtual/G1/open@2000: 2000.0 ops/s p99 5.330 ms err 0
+[12/50] http_closed http/virtual/ZGC/closed: 30708.4 ops/s p99 57.622 ms err 0
+[13/50] http_closed http/platform/G1/closed: 26159.2 ops/s p99 114.456 ms err 0
+[14/50] http_open http/virtual/G1/open@6000: 6000.0 ops/s p99 98.137 ms err 0
+[15/50] http_closed http/virtual/ZGC/closed: 31002.2 ops/s p99 57.098 ms err 0
+[16/50] http_closed http/platform/G1/closed: 26394.7 ops/s p99 114.014 ms err 0
+[17/50] http_open http/virtual/G1/open@6000: 6000.0 ops/s p99 93.212 ms err 0
+[18/50] http_closed http/virtual/ZGC/closed: 30930.1 ops/s p99 58.018 ms err 0
+[19/50] http_closed http/platform/ZGC/closed: 27036.7 ops/s p99 47.869 ms err 0
+[20/50] http_closed http/virtual/G1/closed: 31054.8 ops/s p99 88.306 ms err 0
+[21/50] http_closed http/platform/ZGC/closed: 27234.4 ops/s p99 47.876 ms err 0
+[22/50] http_open http/platform/G1/open@6000: 6000.0 ops/s p99 5.344 ms err 0
+[23/50] http_closed http/platform/ZGC/closed: 27077.4 ops/s p99 47.450 ms err 0
+[24/50] http_open http/virtual/G1/open@2000: 2000.0 ops/s p99 5.417 ms err 0
+[25/50] http_open http/platform/G1/open@3500: 3500.0 ops/s p99 23.214 ms err 0
+[26/50] http_open http/platform/G1/open@2000: 2000.0 ops/s p99 5.342 ms err 0
+[27/50] http_open http/platform/G1/open@3500: 3500.0 ops/s p99 25.373 ms err 0
+[28/50] http_open http/platform/G1/open@6000: 6000.0 ops/s p99 5.334 ms err 0
+[29/50] http_closed http/platform/G1/closed: 26137.1 ops/s p99 117.503 ms err 0
+[30/50] http_open http/virtual/G1/open@6000: 6000.0 ops/s p99 103.781 ms err 0
+[31/50] http_closed http/virtual/G1/closed: 31363.4 ops/s p99 83.568 ms err 0
+[32/50] http_open http/virtual/G1/open@6000: 6000.0 ops/s p99 91.295 ms err 0
+[33/50] http_closed http/virtual/G1/closed: 31009.5 ops/s p99 83.855 ms err 0
+[34/50] http_closed http/platform/G1/closed: 27022.7 ops/s p99 80.487 ms err 0
+[35/50] http_closed http/virtual/ZGC/closed: 31020.9 ops/s p99 56.908 ms err 0
+[36/50] http_open http/virtual/G1/open@2000: 2000.0 ops/s p99 5.447 ms err 0
+[37/50] http_open http/platform/G1/open@3500: 3500.0 ops/s p99 23.693 ms err 0
+[38/50] http_open http/platform/G1/open@6000: 6000.0 ops/s p99 59.419 ms err 0
+[39/50] http_open http/virtual/G1/open@3500: 3500.0 ops/s p99 27.925 ms err 0
+[40/50] http_open http/virtual/G1/open@2000: 2000.0 ops/s p99 5.427 ms err 0
+[41/50] http_open http/virtual/G1/open@3500: 3500.0 ops/s p99 32.195 ms err 0
+[42/50] http_open http/virtual/G1/open@3500: 3500.0 ops/s p99 23.330 ms err 0
+[43/50] http_open http/virtual/G1/open@3500: 3500.0 ops/s p99 33.943 ms err 0
+[44/50] http_closed http/platform/ZGC/closed: 26906.8 ops/s p99 48.407 ms err 0
+[45/50] http_closed http/virtual/G1/closed: 30672.2 ops/s p99 86.350 ms err 0
+[46/50] http_open http/platform/G1/open@6000: 6000.0 ops/s p99 62.848 ms err 0
+[47/50] http_open http/virtual/G1/open@6000: 6000.0 ops/s p99 95.468 ms err 0
+[48/50] http_open http/platform/G1/open@3500: 3500.0 ops/s p99 29.079 ms err 0
+[49/50] http_open http/platform/G1/open@2000: 2000.0 ops/s p99 5.358 ms err 0
+[50/50] http_closed http/virtual/G1/closed: 31110.1 ops/s p99 83.611 ms err 0
+finished; failed=0
+10 probe runs
+[1/10] http_split_virtual four_cores: RESULT,http,virtual,closed,0,200,933759,31125.7,30.786,47.054,85.812,3.23,25,1145,170,896,
+[2/10] http_split_virtual four_cores: RESULT,http,virtual,closed,0,200,939556,31318.4,30.683,46.406,84.373,3.25,25,1152,425,622,
+[3/10] http_split_virtual four_cores: RESULT,http,virtual,closed,0,200,934354,31146.1,30.798,46.890,85.151,3.24,24,1094,328,1277
+[4/10] http_split_platform four_cores: RESULT,http,platform,closed,0,200,783115,26103.4,35.940,41.901,114.156,3.14,21,1324,329,57
+[5/10] http_split_platform four_cores: RESULT,http,platform,closed,0,200,785100,26120.3,36.085,42.265,98.835,3.11,28,1324,317,425
+[6/10] http_split_virtual four_cores: RESULT,http,virtual,closed,0,200,929325,30975.4,30.897,47.634,87.825,3.19,24,1133,193,1171
+[7/10] http_split_platform four_cores: RESULT,http,platform,closed,0,200,809453,26981.5,35.896,39.479,77.283,3.11,17,676,313,280,
+[8/10] http_split_platform four_cores: RESULT,http,platform,closed,0,200,786851,26228.2,35.861,41.065,113.085,3.16,25,1398,317,62
+[9/10] http_split_virtual four_cores: RESULT,http,virtual,closed,0,200,929704,30994.3,30.656,47.748,85.493,3.24,23,1081,443,362,
+[10/10] http_split_platform four_cores: RESULT,http,platform,closed,0,200,791748,26436.5,35.690,40.703,114.263,3.17,21,1297,320,11
+finished; failed=0
+ALLDONE
